@@ -190,7 +190,7 @@ export const CAREERS: Career[] = [
 
   {
     id: 'construction',
-    label: 'Civil Engineering',
+    label: 'Engineering',
     headline: 'Road Engineer',
     summary:
       'Transport construction engineer and qualified surveyor with experience in road ' +
