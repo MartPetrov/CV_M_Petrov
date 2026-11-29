@@ -46,6 +46,13 @@
   margin: 0;
 }
 
+.skill-name,
+.certificates p,
+.languages p,
+.sport-items {
+  font-size: var(--fs-body);
+}
+
 .group-title {
   text-wrap: nowrap;
 }
@@ -53,7 +60,8 @@
   color: #7ba1c9;
   border-bottom: double 5px #fff;
   padding-bottom: 2px;
-  font-size: 1.05em;
+  font-size: var(--fs-title);
+  font-weight: 600;
 }
 
 

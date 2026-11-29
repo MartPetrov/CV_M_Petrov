@@ -16,7 +16,8 @@
   border: 2px solid #4185cd;
   border-radius: 999px;
   padding: 8px 20px;
-  font-size: 1rem;
+  font-size: var(--fs-body);
+  font-weight: 500;
   cursor: pointer;
   transition: background-color 0.2s, color 0.2s;
 }
