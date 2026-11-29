@@ -5,8 +5,13 @@
 }
 
 
+.contact-info p,
 .links {
-  color: #f8fafc;  
+  font-size: var(--fs-body);
+}
+
+.links {
+  color: #f8fafc;
   text-decoration: none;
 }
 
@@ -19,7 +24,8 @@
 /* From Uiverse.io by adamgiebl */
 button {
   font-family: inherit;
-  font-size: 18px;
+  font-size: var(--fs-body);
+  font-weight: 500;
   background: rgb(113, 121, 145);
   color: white;
   display: flex;

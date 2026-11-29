@@ -17,7 +17,26 @@ html {
   padding-top: 20px;
   padding-bottom: 50px;
   width: 75%;
-  font-family: Arial, sans-serif;
+  font-family: var(--font);
+  font-size: 16px;
+}
+
+/* Typography: one font family and one small size scale for the whole site */
+:root {
+  --font: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --fs-name: 1.75rem;   /* Martin Petrov */
+  --fs-lead: 1.125rem;  /* headline under the name */
+  --fs-section: 1rem;   /* WORK EXPERIENCE, SKILLS & TOOLS ... */
+  --fs-title: 1rem;     /* company, role, school, skill group */
+  --fs-body: 0.9375rem; /* paragraphs, skills, languages, links */
+  --fs-meta: 0.8125rem; /* dates */
+  --color-muted: #9fb0c8;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
 }
 
 @media (max-width: 768px) {
@@ -51,8 +70,9 @@ html {
 .collapsible > summary {
   display: block;
   margin: 1em 0;
-  font-size: 1.17em;
-  font-weight: bold;
+  font-size: var(--fs-section);
+  font-weight: 700;
+  letter-spacing: 0.06em;
   cursor: pointer;
   list-style: none;
   user-select: none;

@@ -8,11 +8,16 @@
 
 
 .mainHeader p {
-  font-size: 1.0rem;
+  font-size: var(--fs-lead);
+  font-weight: 500;
+  color: #4185cd;
 }
-.describe {
+.mainHeader .describe {
   max-width: 100rem;
-  font-size: 1.2rem;
+  margin-top: 8px;
+  font-size: var(--fs-body);
+  font-weight: 400;
+  color: #f8fafc;
 }
 
 .mainHeader img {
@@ -21,14 +26,14 @@
 }
 
 h1 {
-  font-size: 1.25rem;
+  font-size: var(--fs-name);
+  font-weight: 700;
   margin: 0;
   padding: 0;
 }
 
 p {
   margin: 0;
-  font-size: 0.8rem;
   text-wrap: balance;
 }
 
@@ -41,9 +46,5 @@ p {
     width: 4.5rem;
   }
 
-  h1 {
-    font-size: 1.5rem;
-    margin: 0;
-    padding: 0;
-  }
+
 }
