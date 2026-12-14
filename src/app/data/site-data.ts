@@ -12,6 +12,8 @@ export interface Entry {
   title: string;
   /** Second line: company or school, and the period. */
   place: string;
+  /** Optional links shown under the entry, e.g. certificates (path under /public or a URL). */
+  links?: { label: string; url: string }[];
 }
 
 export interface SkillGroup {
@@ -141,7 +143,15 @@ export const PROFESSIONS: Profession[] = [
         place: 'MG graphy’s · портрети, събития, архитектура, природа',
       },
     ],
-    education: [],
+    education: [
+      {
+        title: 'LinkedIn Learning · 5 курса по фотография',
+        place: 'Сертификати · 09 – 10/2026',
+        links: [
+          { label: 'Виж сертификатите', url: 'https://www.icloud.com/iclouddrive/095IYuIAIzYpW0aSvLQKYK3uA' },
+        ],
+      },
+    ],
     skills: [
       {
         title: 'Фотография',

@@ -27,6 +27,13 @@
             <div class="entry">
               <span class="entry-title">{{ e.title }}</span>
               <span class="muted">{{ e.place }}</span>
+              @if (e.links?.length) {
+                <div class="certs">
+                  @for (l of e.links; track l.url) {
+                    <a class="cert" [href]="l.url" target="_blank" rel="noopener noreferrer">{{ l.label }} ↗</a>
+                  }
+                </div>
+              }
             </div>
           }
         }
