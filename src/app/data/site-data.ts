@@ -148,11 +148,7 @@ export const PROFESSIONS: Profession[] = [
         title: 'LinkedIn Learning · 5 курса по фотография',
         place: 'Сертификати · 09 – 10/2026',
         links: [
-          { label: 'Introduction to Photography', url: 'certificates/introduction-to-photography.pdf' },
-          { label: 'The Traveling Photographer: The Basics', url: 'certificates/traveling-photographer.pdf' },
-          { label: 'Exposure (part 1)', url: 'certificates/exposure-part-1.pdf' },
-          { label: 'Exposure (part 2)', url: 'certificates/exposure-part-2.pdf' },
-          { label: 'Lenses', url: 'certificates/lenses.pdf' },
+          { label: 'Виж сертификатите', url: 'https://www.icloud.com/iclouddrive/02bTdSb9zw4P3g6Ik266t8E0Q' },
         ],
       },
     ],
