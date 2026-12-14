@@ -11,4 +11,7 @@ h3.spaced { margin-top: 12px; }
 .group-title { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { font-size: 0.875rem; font-weight: 500; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; }
+.certs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.cert { font-size: 0.8125rem; font-weight: 600; color: var(--deep); background: var(--soft); border-radius: 999px; padding: 6px 12px; text-decoration: none; }
+.cert:hover { filter: brightness(0.96); text-decoration: underline; }
 @media (max-width: 760px) { .panel { padding: 22px; } }

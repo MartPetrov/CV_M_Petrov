@@ -12,6 +12,8 @@ export interface Entry {
   title: string;
   /** Second line: company or school, and the period. */
   place: string;
+  /** Optional links shown under the entry, e.g. certificates (path under /public or a URL). */
+  links?: { label: string; url: string }[];
 }
 
 export interface SkillGroup {
@@ -141,7 +143,19 @@ export const PROFESSIONS: Profession[] = [
         place: 'MG graphy’s · портрети, събития, архитектура, природа',
       },
     ],
-    education: [],
+    education: [
+      {
+        title: 'LinkedIn Learning · 5 курса по фотография (около 11 часа)',
+        place: 'Сертификати · 09 – 10/2026',
+        links: [
+          { label: 'Introduction to Photography', url: 'certificates/introduction-to-photography.pdf' },
+          { label: 'The Traveling Photographer: The Basics', url: 'certificates/traveling-photographer.pdf' },
+          { label: 'Exposure (part 1)', url: 'certificates/exposure-part-1.pdf' },
+          { label: 'Exposure (part 2)', url: 'certificates/exposure-part-2.pdf' },
+          { label: 'Lenses', url: 'certificates/lenses.pdf' },
+        ],
+      },
+    ],
     skills: [
       {
         title: 'Фотография',
