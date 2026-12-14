@@ -145,7 +145,7 @@ export const PROFESSIONS: Profession[] = [
     ],
     education: [
       {
-        title: 'LinkedIn Learning · 5 курса по фотография (около 11 часа)',
+        title: 'LinkedIn Learning · 5 курса по фотография',
         place: 'Сертификати · 09 – 10/2026',
         links: [
           { label: 'Introduction to Photography', url: 'certificates/introduction-to-photography.pdf' },
