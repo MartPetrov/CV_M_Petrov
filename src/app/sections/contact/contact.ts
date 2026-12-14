@@ -1,23 +1,22 @@
-import { Component, EventEmitter, Output, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
+import { SITE } from '../../data/site-data';
+import { ProfessionService } from '../../data/profession.service';
+import { Icon } from '../../shared/icon';
 
 type FormStatus = 'idle' | 'sending' | 'success' | 'error';
 
 @Component({
-  selector: 'app-contact-form',
-  imports: [],
-  templateUrl: './contact-form.html',
-  styleUrl: './contact-form.css',
+  selector: 'app-contact',
+  imports: [Icon],
+  templateUrl: './contact.html',
+  styleUrl: './contact.css',
 })
-export class ContactForm {
-  @Output() close = new EventEmitter();
+export class Contact {
+  protected readonly site = SITE;
+  protected readonly selection = inject(ProfessionService);
+  protected readonly status = signal<FormStatus>('idle');
 
-  status = signal<FormStatus>('idle');
-
-  onCancel() {
-    this.close.emit();
-  }
-
-  async onSubmit(event: SubmitEvent) {
+  async onSubmit(event: SubmitEvent): Promise<void> {
     event.preventDefault();
     const form = event.target as HTMLFormElement;
     this.status.set('sending');

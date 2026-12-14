@@ -1,0 +1,14 @@
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.panel { padding: 32px; display: flex; flex-wrap: wrap; gap: 40px; }
+.col-main { flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.col-side { flex: 1 1 280px; display: flex; flex-direction: column; gap: 18px; }
+h3 { margin: 0; font-size: 1.25rem; font-weight: 700; }
+h3.spaced { margin-top: 12px; }
+.entry { display: flex; flex-direction: column; gap: 4px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+.entry-title { font-size: 1.0625rem; font-weight: 600; }
+.entry .muted { font-size: 0.9375rem; }
+.group { display: flex; flex-direction: column; gap: 10px; }
+.group-title { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font-size: 0.875rem; font-weight: 500; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; }
+@media (max-width: 760px) { .panel { padding: 22px; } }
