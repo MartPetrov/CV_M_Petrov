@@ -1,0 +1,50 @@
+<section id="experience" class="section">
+  <div class="wrap stack">
+    <h2>Опит, образование и умения</h2>
+
+    <div class="tabs" role="tablist" aria-label="Професия">
+      @for (p of selection.professions; track p.id) {
+        <button type="button" role="tab" class="pill" [class.active]="p.id === profession().id"
+          [attr.aria-selected]="p.id === profession().id" (click)="selection.select(p.id)">
+          {{ p.label }}
+        </button>
+      }
+    </div>
+
+    <div class="card panel" role="tabpanel">
+      <div class="col-main">
+        <h3>Опит</h3>
+        @for (w of profession().work; track w.title) {
+          <div class="entry">
+            <span class="entry-title">{{ w.title }}</span>
+            <span class="muted">{{ w.place }}</span>
+          </div>
+        }
+
+        @if (profession().education.length) {
+          <h3 class="spaced">Образование</h3>
+          @for (e of profession().education; track e.title) {
+            <div class="entry">
+              <span class="entry-title">{{ e.title }}</span>
+              <span class="muted">{{ e.place }}</span>
+            </div>
+          }
+        }
+      </div>
+
+      <div class="col-side">
+        <h3>Умения</h3>
+        @for (g of profession().skills; track g.title) {
+          <div class="group">
+            <span class="group-title">{{ g.title }}</span>
+            <div class="chips">
+              @for (s of g.items; track s) {
+                <span class="chip">{{ s }}</span>
+              }
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

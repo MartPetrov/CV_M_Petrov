@@ -1,0 +1,34 @@
+<section id="portfolio" class="section alt">
+  <div class="wrap stack">
+    <div class="brand">
+      <img [src]="portfolio.logo" width="84" height="84" [alt]="portfolio.brand + ' лого'" />
+      <p class="eyebrow">Фотография · {{ portfolio.brand }}</p>
+    </div>
+
+    <div class="grid">
+      @for (photo of photos; track photo.src; let i = $index) {
+        <button type="button" class="tile" [class.wide]="i === 0" (click)="open(i)"
+          [attr.aria-label]="'Отвори: ' + photo.alt">
+          <img [src]="photo.src" [alt]="photo.alt" loading="lazy" />
+        </button>
+      }
+    </div>
+
+    <a class="btn btn-dark insta" [href]="instagram.url" target="_blank" rel="noopener noreferrer">
+      <app-icon name="instagram" [size]="20" />
+      Още снимки в Instagram · {{ instagram.handle }}
+    </a>
+  </div>
+</section>
+
+@if (current(); as photo) {
+  <div class="lightbox" role="dialog" aria-modal="true" [attr.aria-label]="photo.alt" (click)="close()">
+    <button type="button" class="lb-close btn btn-accent" (click)="close()">✕ Затвори</button>
+    <button type="button" class="lb-nav" aria-label="Предишна" (click)="step(-1); $event.stopPropagation()">‹</button>
+    <figure (click)="$event.stopPropagation()">
+      <img [src]="photo.src" [alt]="photo.alt" />
+      <figcaption>{{ photo.alt }} · {{ openIndex()! + 1 }} / {{ photos.length }}</figcaption>
+    </figure>
+    <button type="button" class="lb-nav" aria-label="Следваща" (click)="step(1); $event.stopPropagation()">›</button>
+  </div>
+}

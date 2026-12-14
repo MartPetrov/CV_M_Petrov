@@ -1,0 +1,62 @@
+<section id="contact" class="section dark">
+  <div class="wrap contact-row">
+    <div class="info">
+      <p class="eyebrow on-dark">Запитване</p>
+      <h2>Имаш задача? Пиши ми.</h2>
+      <p class="lead">Попълни формата и съобщението ще дойде директно при мен. Обикновено отговарям до 24 часа.</p>
+      <ul class="links">
+        <li><app-icon name="pin" [size]="20" />{{ site.location }}</li>
+        <li>
+          <a [href]="site.linkedin" target="_blank" rel="noopener noreferrer">
+            <app-icon name="linkedin" [size]="20" />LinkedIn
+          </a>
+        </li>
+        <li>
+          <a [href]="site.instagram.url" target="_blank" rel="noopener noreferrer">
+            <app-icon name="instagram" [size]="20" />Instagram · {{ site.instagram.handle }}
+          </a>
+        </li>
+      </ul>
+      <div class="qr">
+        <img [src]="site.qr" width="120" height="120" alt="QR код към сайта" />
+        <div>
+          <strong>Сканирай или сподели</strong>
+          <span>{{ site.shortUrl }}</span>
+        </div>
+      </div>
+    </div>
+
+    <form class="form" (submit)="onSubmit($event)">
+      <input type="hidden" name="access_key" [value]="site.web3formsKey" />
+      <input type="hidden" name="from_name" value="Сайт martpetrov.github.io" />
+      <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" />
+
+      <label>
+        За какво ме търсиш?
+        <select name="subject">
+          @for (p of selection.professions; track p.id) {
+            <option [value]="'Запитване от сайта: ' + p.label" [selected]="p.id === selection.selectedId()">
+              {{ p.label }}
+            </option>
+          }
+          <option value="Запитване от сайта: Друго">Друго</option>
+        </select>
+      </label>
+      <div class="two">
+        <label>Име <input name="name" type="text" placeholder="Иван Иванов" required /></label>
+        <label>Твоят имейл <input name="email" type="email" placeholder="ivan@mail.bg" required /></label>
+      </div>
+      <label>
+        Съобщение
+        <textarea name="message" rows="4" placeholder="Разкажи накратко какво ти трябва и кога" required></textarea>
+      </label>
+      <button type="submit" class="btn btn-accent submit" [disabled]="status() === 'sending'">
+        {{ status() === 'sending' ? 'Изпращане…' : 'Изпрати запитване' }}
+      </button>
+      <p class="note ok" aria-live="polite" [hidden]="status() !== 'success'">Благодаря! Съобщението е изпратено.</p>
+      <p class="note err" aria-live="polite" [hidden]="status() !== 'error'">
+        Нещо се обърка. Опитай пак след малко или ми пиши в LinkedIn.
+      </p>
+    </form>
+  </div>
+</section>

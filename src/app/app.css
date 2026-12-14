@@ -1,11 +1,1 @@
-/* Same gap between the three cards (intro, contacts, main content) */
-:host > app-header,
-:host > app-contact-info,
-:host > app-main-content {
-  display: block;
-}
-
-:host > app-header,
-:host > app-contact-info {
-  margin-bottom: 24px;
-}
+footer { background: var(--footer); color: var(--on-dark-muted); padding: 24px; font-size: 0.875rem; text-align: center; }
