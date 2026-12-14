@@ -148,7 +148,7 @@ export const PROFESSIONS: Profession[] = [
         title: 'LinkedIn Learning · 5 курса по фотография',
         place: 'Сертификати · 09 – 10/2026',
         links: [
-          { label: 'Виж сертификатите', url: 'https://www.icloud.com/iclouddrive/02bTdSb9zw4P3g6Ik266t8E0Q' },
+          { label: 'Виж сертификатите', url: 'https://www.icloud.com/iclouddrive/095IYuIAIzYpW0aSvLQKYK3uA' },
         ],
       },
     ],
